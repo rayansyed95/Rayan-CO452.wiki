@@ -18,16 +18,16 @@ Print a list of songs over a given number of plays
 ![test1](https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Main%20menu.PNG)
 
 ### Main Menu Print All Songs
-https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Print%20all%20songs.PNG
+![test2](https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Print%20all%20songs.PNG)
 
 ### Add Song
-https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Add%20songs.PNG
+![test3](https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Add%20songs.PNG)
 
 ### Delete Song
-https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Delete%20Song.PNG
+![test4](https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Delete%20Song.PNG)
 
 ### Print Top Songs
-https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Print%20top%20songs.PNG
+![test5](https://github.com/rayansyed95/Rayan-CO452/blob/main/java/Rayan%20Syed-CO452/Friday10/images/Print%20top%20songs.PNG)
 
 ## Black Box Tests on Menu Choice
 
